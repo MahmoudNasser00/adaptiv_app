@@ -1,13 +1,12 @@
-
 import 'package:flutter/material.dart';
 import 'features/home/home_screen.dart';
 
 void main() {
-  runApp(const SignSightApp());
+  runApp(const MyApp());
 }
 
-class SignSightApp extends StatelessWidget {
-  const SignSightApp({super.key});
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
